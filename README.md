@@ -2,7 +2,7 @@
 **PHP Expense Tracker App**: A simple expense tracker built with PHP, MySQL, and Tailwind CSS.
 
 ## Live Demo
-[View Spendly][https://spendly.freedev.app/]
+[Visit Spendly](https://spendly.freedev.app/)
 
 ## Features
 - Create, view, edit, and delete expenses.
